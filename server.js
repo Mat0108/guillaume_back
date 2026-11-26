@@ -67,9 +67,11 @@ connectWithRetry();
 const expoRoute = require("./app/routes/ExpoRoute");
 const tableauRoute = require("./app/routes/TableauRoute")
 const mailRoute = require("./app/routes/MailRoute")
+const astroRoute = require("./app/routes/AstroRoute")
 expoRoute(app, corsOptions);
 tableauRoute(app,corsOptions)
 mailRoute(app,corsOptions)
+astroRoute(app,corsOptions)
 
 
 app.get("/", (req, res) => {
